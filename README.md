@@ -1,32 +1,21 @@
-# React + TypeScript + Vite
+![logo](public/favicon.svg)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# Bricks - An atomic simulation
 
-Currently, two official plugins are available:
+**Your door to discover the periodic world!** Simply type the symbol of the element you want to know about to instantly get a Bohr-type representation of its atom and some really interesting extra information about it.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+It's just as easy as following 2 steps:
 
-## React Compiler
+## 1. Type the element symbol
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![type the element symbol](images/1.png)
 
-## Expanding the Oxlint configuration
+## 2. Press enter
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+![press enter](images/2.png)
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+## That's it! 🎉
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Now you have a page full of interesting info about the element you picked, plus a Bohr-type atomic representation! Try out some different elements to try to find relations between them (maybe try elements of the same **period** or **family**? 😕).
+
+Made with ❤️ by [@Tecnosamba](https://github.com/tecnosamba)
