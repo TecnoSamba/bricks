@@ -16,6 +16,6 @@ It's just as easy as following 2 steps:
 
 ## That's it! 🎉
 
-Now you have a page full of interesting info about the element you picked, plus a Bohr-type atomic representation! Try out some different elements to try to find relations between them (maybe try elements of the same **period** or **family**? 😕).
+Now you have a page full of interesting info about the element you picked, plus a Bohr-type atomic representation! Try out some different elements to try to find relations between them (maybe try elements of the same **period** or **family**? 🤔).
 
 Made with ❤️ by [@Tecnosamba](https://github.com/tecnosamba)
