@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Tektur";
+  src: url("/fonts/Tektur/Tektur-VariableFont_wdth,wght.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 75% 100%;
+  font-display: swap;
+}
+
+body {
+  font-family: 'Tektur' !important;
+  @apply bg-neutral-900;
+  @apply text-neutral-100;
+}
