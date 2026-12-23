@@ -34,10 +34,13 @@ function Greeting() {
     }
 
     return (
-        <main className="w-screen h-screen flex flex-col items-center justify-center gap-4">
-            <Logo />
-            <input type="text" autoFocus placeholder="Type an element to start" className={`text-center p-2 text-lg focus-visible:outline-0 border rounded-lg ${inputState === 'initial' ? 'border-transparent bg-transparent' : inputState === 'ok' ? 'border-green-800 bg-green-800' : 'border-red-800 bg-red-800'} capitalize placeholder:normal-case`} value={inputEl} onChange={handleChange} onKeyDown={(e) => { if (e.key === 'Enter') handleSubmit(e) }} maxLength={2} />
-        </main>
+        <>
+            <main className="w-screen h-screen flex flex-col items-center justify-center gap-4">
+                <Logo />
+                <input type="text" autoFocus placeholder="Type an element to start" className={`text-center p-2 text-lg focus-visible:outline-0 border rounded-lg ${inputState === 'initial' ? 'border-transparent bg-transparent' : inputState === 'ok' ? 'border-green-800 bg-green-800' : 'border-red-800 bg-red-800'} capitalize placeholder:normal-case`} value={inputEl} onChange={handleChange} onKeyDown={(e) => { if (e.key === 'Enter') handleSubmit(e) }} maxLength={2} />
+            </main>
+            <span className="fixed bottom-4 right-6">Made with ❤️ by <a href="https://gtihub.com/tecnosamba" target="__blank" className="underline">@Tecnosamba</a></span>
+        </>
     )
 }
 
